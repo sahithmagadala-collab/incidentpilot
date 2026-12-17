@@ -4,9 +4,8 @@
 
 > **HackwithHyderabad 4.0** — *AI Agents That Learn Using Hindsight* Track
 
-**🌐 Live Demo:** [https://<your-app-url>.streamlit.app](https://<your-app-url>.streamlit.app)  
-**🎬 60s Demo Video:** [Watch the Walkthrough](<your-video-url>)
-
+**🌐 Live Demo:** [https://incidentpilot-u7et22hsfuk3i7heww2tm5.streamlit.app/](https://incidentpilot-u7et22hsfuk3i7heww2tm5.streamlit.app/)  
+**💻 GitHub Repo:** [https://github.com/sahithmagadala-collab/incidentpilot](https://github.com/sahithmagadala-collab/incidentpilot)
 ---
 
 ## 🎯 The Problem

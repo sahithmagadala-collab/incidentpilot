@@ -2,13 +2,16 @@
 
 **An AI-powered SRE incident response agent that learns from every outage — built with [Hindsight Memory](https://api.hindsight.vectorize.io) and the [Gemini API](https://ai.google.dev/).**
 
-> Built for **HackwithHyderabad 4.0** — *AI Agents That Learn Using Hindsight* track.
+> **HackwithHyderabad 4.0** — *AI Agents That Learn Using Hindsight* Track
+
+**🌐 Live Demo:** [https://<your-app-url>.streamlit.app](https://<your-app-url>.streamlit.app)  
+**🎬 60s Demo Video:** [Watch the Walkthrough](<your-video-url>)
 
 ---
 
 ## 🎯 The Problem
 
-Engineering teams lose hours fighting the **same outages twice**. Standard AI copilots are stateless: every time an alert fires, they give generic textbook troubleshooting steps, forget which fixes already failed, and miss patterns across microservices.
+Engineering teams lose hours fighting the **same outages twice**. Standard AI copilots are stateless: every time an alert fires, they return generic textbook troubleshooting steps, forget which fixes already failed, and miss recurring patterns across microservices.
 
 ## 💡 The Solution
 
@@ -16,8 +19,8 @@ Engineering teams lose hours fighting the **same outages twice**. Standard AI co
 
 - **Avoids past dead ends:** Explicitly warns engineers away from troubleshooting steps that already failed in previous incidents.
 - **Cites real history:** Recalls matching root causes and verified fixes across services (e.g., applying a `checkout-service` Redis pool fix to `payment-service`).
-- **Gets smarter after every outage:** Engineers click **Mark Resolved & Retain** to save postmortems directly into Hindsight Cloud—improving the very next triage in real time.
-- **Executive Impact:** Tracks stored memories, cumulative **MTTR saved**, and **dead ends avoided**, with one-click exportable Markdown postmortems.
+- **Gets smarter after every outage:** Clicking **Mark Resolved & Retain** saves postmortems directly into Hindsight Cloud—improving the very next triage in real time.
+- **Tracks measurable impact:** Live executive KPIs display stored memories, cumulative **MTTR saved**, and **dead ends avoided**, with one-click exportable Markdown postmortems.
 
 ---
 
